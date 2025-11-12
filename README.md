@@ -1,12 +1,4 @@
-## Hi there 👋
-
-<!--
-**HasirM01/HasirM01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...# 👋 Hi there, I'm **S. Mohamed Hasir**  
+# 👋 Hi there, I'm **S. Mohamed Hasir**  
 
 🎯 **Generative AI & Cloud Enthusiast | Machine Learning Developer | Flask Developer | AWS Certified Cloud Practitioner**  
 
@@ -96,12 +88,3 @@ Here are some ideas to get you started:
 
 > ✨ *“The future belongs to those who can combine AI intelligence with cloud scalability.”*  
 > — *S. Mohamed Hasir*
-
-
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
